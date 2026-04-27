@@ -1,6 +1,6 @@
 # kanban-infra
 
-Infraestructura Docker compartida para desarrollo local: Postgres, Redis y MinIO (S3-compatible).
+Infraestructura Docker compartida para desarrollo local: Postgres y Redis.
 
 ## Uso
 
@@ -15,11 +15,6 @@ Servicios expuestos en `localhost`:
 |----------|--------|-------|
 | Postgres | 5432 | user/password/db: `kanban` |
 | Redis    | 6379 | sin auth |
-| MinIO API| 9000 | endpoint S3 |
-| MinIO UI | 9001 | http://localhost:9001 (minioadmin/minioadmin) |
-
-El contenedor `minio-init` crea automáticamente el bucket `kanban-attachments`
-con política pública de descarga al arranque y termina.
 
 ## Parar
 
